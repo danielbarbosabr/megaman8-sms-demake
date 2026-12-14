@@ -13,7 +13,6 @@
 ![Status](https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-F07F1A?style=for-the-badge)
 ![Plataforma](https://img.shields.io/badge/PLATAFORMA-MASTER%20SYSTEM-195BA0?style=for-the-badge&logo=sega&logoColor=white)
 ![Fangame](https://img.shields.io/badge/FANGAME-N%C3%83O%20OFICIAL-D8141B?style=for-the-badge)
-![Gratuito](https://img.shields.io/badge/100%25-GRATUITO-2EA44F?style=for-the-badge)
 
 <br>
 
@@ -23,14 +22,15 @@
 [![Galeria](https://img.shields.io/badge/GALERIA-195BA0?style=flat-square)](#galeria)
 [![Roadmap](https://img.shields.io/badge/ROADMAP-195BA0?style=flat-square)](#roadmap)
 [![Fontes](https://img.shields.io/badge/FONTES-F07F1A?style=flat-square)](#fontes-e-créditos)
-[![Ajudar](https://img.shields.io/badge/AJUDAR-195BA0?style=flat-square&logo=github&logoColor=white)](#como-ajudar)
+[![Ajudar](https://img.shields.io/badge/AJUDAR-195BA0?style=flat-square)](#como-ajudar)
+[![Contato](https://img.shields.io/badge/CONTATO-5865F2?style=flat-square&logo=discord&logoColor=white)](#entre-em-contato)
 [![Aviso legal](https://img.shields.io/badge/AVISO%20LEGAL-D8141B?style=flat-square)](#aviso-legal)
 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
 
-## Sobre
+## <img src="https://api.iconify.design/lucide/info.svg?color=%23195BA0" width="28" height="28" align="absmiddle" alt=""> Sobre
 
 **Mega Man 8: Remake & Demake** é um **demake de *Mega Man 8*** para o **Sega Master System**, com melhorias e extras inspirados na versão de **Sega Saturn**. O projeto adapta fases, chefes, gráficos e músicas aos limites do hardware de 8 bits.
 
@@ -44,14 +44,13 @@
 | **Base do projeto** | Rockman 8 Famicom (Mega Man Fanon Wiki) |
 | **Mecânica base** | Mega Man 2 Homebrew (SMS Power!) |
 | **Músicas** | MIDIs do Mega Man 2 Homebrew (SMS Power!) |
-| **Criador** | Daniel Barbosa BR |
-| **Preço** | Gratuito |
+| **Criador** | [Daniel Barbosa BR](https://disboard.org/pt-br/server/1065813783437643837) |
 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
 
-## A história
+## <img src="https://api.iconify.design/lucide/book-open.svg?color=%23D8141B" width="28" height="28" align="absmiddle" alt=""> A história
 
 Quando criança, eu jogava muito *Mega Man*, incluindo o *Mega Man 9*, e também tinha um Master System da Tectoy. Este projeto junta essas duas lembranças em uma pergunta:
 
@@ -63,7 +62,7 @@ Quando criança, eu jogava muito *Mega Man*, incluindo o *Mega Man 9*, e também
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
 
-## O que esperar
+## <img src="https://api.iconify.design/lucide/sparkles.svg?color=%23F07F1A" width="28" height="28" align="absmiddle" alt=""> O que esperar
 
 <table>
   <tr>
@@ -98,7 +97,7 @@ Conteúdo inspirado na versão de Saturn, incluindo as lutas contra **Cut Man** 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
 
-## Galeria
+## <img src="https://api.iconify.design/lucide/images.svg?color=%23195BA0" width="28" height="28" align="absmiddle" alt=""> Galeria
 
 > Capturas do projeto rodando em emulador. Serão atualizadas conforme o desenvolvimento avança.
 
@@ -121,7 +120,7 @@ Conteúdo inspirado na versão de Saturn, incluindo as lutas contra **Cut Man** 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
 
-## Roadmap
+## <img src="https://api.iconify.design/lucide/map.svg?color=%23D8141B" width="28" height="28" align="absmiddle" alt=""> Roadmap
 
 > Os itens abaixo são planos e podem mudar durante o desenvolvimento.
 
@@ -133,7 +132,7 @@ Conteúdo inspirado na versão de Saturn, incluindo as lutas contra **Cut Man** 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
 
-## Fontes e créditos
+## <img src="https://api.iconify.design/lucide/link.svg?color=%23F07F1A" width="28" height="28" align="absmiddle" alt=""> Fontes e créditos
 
 Este projeto só existe graças ao trabalho de outras pessoas da comunidade. Estas são as fontes usadas:
 
@@ -154,7 +153,7 @@ Os direitos de cada material pertencem aos seus respectivos autores. Se você é
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
 
-## Como ajudar
+## <img src="https://api.iconify.design/lucide/users.svg?color=%23195BA0" width="28" height="28" align="absmiddle" alt=""> Como ajudar
 
 Ideias, testes e relatos de bugs são bem-vindos. Abra uma **Issue** neste repositório.
 
@@ -166,7 +165,21 @@ Ideias, testes e relatos de bugs são bem-vindos. Abra uma **Issue** neste repos
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
 
-## FAQ
+## <img src="https://api.iconify.design/lucide/send.svg?color=%235865F2" width="28" height="28" align="absmiddle" alt=""> Entre em contato
+
+Quer conversar sobre o projeto, tirar dúvidas ou acompanhar as novidades? Fale comigo por aqui:
+
+<div align="center">
+
+[![Discord](https://img.shields.io/badge/DISCORD-Entrar%20no%20servidor-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dRmtV2tTMz)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Daniel%20Barbosa-0A66C2?style=for-the-badge)](https://linkedin.com/in/daniel-barbosa-4181b4266/)
+[![E-mail](https://img.shields.io/badge/E--MAIL-Enviar%20mensagem-D8141B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dannybarbosalimabr@gmail.com)
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
+
+## <img src="https://api.iconify.design/lucide/circle-help.svg?color=%23F07F1A" width="28" height="28" align="absmiddle" alt=""> FAQ
 
 <details>
 <summary><b>O jogo é gratuito?</b></summary>
@@ -194,7 +207,7 @@ Não. Este é um projeto de fã, sem qualquer vínculo com essas empresas.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
 
-## Aviso legal
+## <img src="https://api.iconify.design/lucide/scale.svg?color=%23D8141B" width="28" height="28" align="absmiddle" alt=""> Aviso legal
 
 > **Este é um projeto de fã, não oficial e sem fins lucrativos.**
 
@@ -210,7 +223,7 @@ Não. Este é um projeto de fã, sem qualquer vínculo com essas empresas.
 
 <div align="center">
 
-**Feito com nostalgia por Daniel Barbosa BR** 🇧🇷
+**Feito com nostalgia por [Daniel Barbosa BR](https://disboard.org/pt-br/server/1065813783437643837)** 🇧🇷
 
 <sub>Apoie os lançamentos oficiais da Capcom.</sub>
 
