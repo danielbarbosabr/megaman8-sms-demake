@@ -2,64 +2,68 @@
 
 <img src="capa.svg" alt="Capa do fangame Mega Man 8: Remake & Demake para Master System" width="400">
 
-<br>
+<br><br>
 
 # MEGA MAN 8: REMAKE & DEMAKE
 
-**Um clássico de 32 bits reimaginado para o Sega Master System**
+### Um clássico de 32 bits reimaginado para o Sega Master System
 
 <br>
 
 ![Status](https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-F07F1A?style=for-the-badge)
-![Plataforma](https://img.shields.io/badge/PLATAFORMA-MASTER%20SYSTEM-195BA0?style=for-the-badge)
-![Tipo](https://img.shields.io/badge/TIPO-FANGAME%20N%C3%83O%20OFICIAL-D8141B?style=for-the-badge)
-![Preço](https://img.shields.io/badge/PRE%C3%87O-GRATUITO-2EA44F?style=for-the-badge)
+![Plataforma](https://img.shields.io/badge/PLATAFORMA-MASTER%20SYSTEM-195BA0?style=for-the-badge&logo=sega&logoColor=white)
+![Fangame](https://img.shields.io/badge/FANGAME-N%C3%83O%20OFICIAL-D8141B?style=for-the-badge)
+![Gratuito](https://img.shields.io/badge/100%25-GRATUITO-2EA44F?style=for-the-badge)
 
 <br>
 
-[Sobre](#sobre) &nbsp;·&nbsp;
-[História](#história) &nbsp;·&nbsp;
-[Recursos](#recursos) &nbsp;·&nbsp;
-[Galeria](#galeria) &nbsp;·&nbsp;
-[Roadmap](#roadmap) &nbsp;·&nbsp;
-[Créditos](#créditos-e-fontes) &nbsp;·&nbsp;
-[Contribuir](#como-contribuir) &nbsp;·&nbsp;
-[FAQ](#faq) &nbsp;·&nbsp;
-[Aviso legal](#aviso-legal)
+[![Sobre](https://img.shields.io/badge/SOBRE-195BA0?style=flat-square)](#sobre)
+[![História](https://img.shields.io/badge/HIST%C3%93RIA-195BA0?style=flat-square)](#a-história)
+[![Recursos](https://img.shields.io/badge/RECURSOS-195BA0?style=flat-square)](#o-que-esperar)
+[![Galeria](https://img.shields.io/badge/GALERIA-195BA0?style=flat-square)](#galeria)
+[![Roadmap](https://img.shields.io/badge/ROADMAP-195BA0?style=flat-square)](#roadmap)
+[![Fontes](https://img.shields.io/badge/FONTES-F07F1A?style=flat-square)](#fontes-e-créditos)
+[![Ajudar](https://img.shields.io/badge/AJUDAR-195BA0?style=flat-square&logo=github&logoColor=white)](#como-ajudar)
+[![Aviso legal](https://img.shields.io/badge/AVISO%20LEGAL-D8141B?style=flat-square)](#aviso-legal)
 
 </div>
 
-<br>
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
 
 ## Sobre
 
-**Mega Man 8: Remake & Demake** é um fangame que leva *Mega Man 8*, lançado originalmente em 32 bits, para o **Sega Master System**. O projeto adapta fases, chefes, gráficos e músicas aos limites do hardware de 8 bits e traz melhorias e extras inspirados na versão de **Sega Saturn**.
+**Mega Man 8: Remake & Demake** é um **demake de *Mega Man 8*** para o **Sega Master System**, com melhorias e extras inspirados na versão de **Sega Saturn**. O projeto adapta fases, chefes, gráficos e músicas aos limites do hardware de 8 bits.
 
-### Ficha técnica
+<div align="center">
 
 | | |
 |:--|:--|
-| **Título** | Mega Man 8: Remake & Demake |
 | **Jogo base** | *Mega Man 8* |
 | **Plataforma alvo** | Sega Master System |
 | **Inspiração dos extras** | Versão de Sega Saturn |
+| **Base do projeto** | Rockman 8 Famicom (Mega Man Fanon Wiki) |
+| **Mecânica base** | Mega Man 2 Homebrew (SMS Power!) |
+| **Músicas** | MIDIs do Mega Man 2 Homebrew (SMS Power!) |
 | **Criador** | Daniel Barbosa BR |
-| **Status** | Em desenvolvimento |
 | **Preço** | Gratuito |
 
-<br>
+</div>
 
-## História
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
+
+## A história
 
 Quando criança, eu jogava muito *Mega Man*, incluindo o *Mega Man 9*, e também tinha um Master System da Tectoy. Este projeto junta essas duas lembranças em uma pergunta:
 
-> ### Como seria o *Mega Man 8* no console da minha infância?
+<div align="center">
 
-<br>
+### Como seria o *Mega Man 8* no console da minha infância?
 
-## Recursos
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
+
+## O que esperar
 
 <table>
   <tr>
@@ -92,7 +96,7 @@ Conteúdo inspirado na versão de Saturn, incluindo as lutas contra **Cut Man** 
   </tr>
 </table>
 
-<br>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
 
 ## Galeria
 
@@ -113,15 +117,101 @@ Conteúdo inspirado na versão de Saturn, incluindo as lutas contra **Cut Man** 
       <sub>Primeira fase</sub>
     </td>
   </tr>
-  <tr>
-    <td align="center" width="33%">
-      <img src="docs/prints/luta-contra-chefe.png" alt="Luta contra chefe" width="100%"><br>
-      <sub>Luta contra chefe</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/prints/cut-man.png" alt="Luta extra: Cut Man" width="100%"><br>
-      <sub>Luta extra: Cut Man</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="docs/prints/wood-man.png" alt="Luta extra: Wood Man" width="100%"><br>
-      <sub>Luta extra: Wood Man</sub>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
+
+## Roadmap
+
+> Os itens abaixo são planos e podem mudar durante o desenvolvimento.
+
+- [ ] Recriar fases e chefes dentro dos limites do console
+- [ ] Adaptar gráficos e sons para o estilo 8 bits
+- [ ] Incluir as lutas extras contra **Cut Man** e **Wood Man**
+- [ ] Criar uma galeria de artes
+- [ ] Testar em emuladores e no console real
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
+
+## Fontes e créditos
+
+Este projeto só existe graças ao trabalho de outras pessoas da comunidade. Estas são as fontes usadas:
+
+<div align="center">
+
+[![SMS Power!](https://img.shields.io/badge/SMS%20POWER!-Mega%20Man%202%20Homebrew-195BA0?style=for-the-badge&logo=sega&logoColor=white)](https://www.smspower.org/Homebrew/MegaMan2-SMS)
+[![Mega Man Fanon Wiki](https://img.shields.io/badge/FANDOM-Rockman%208%20Famicom-FA005A?style=for-the-badge&logo=fandom&logoColor=white)](https://megamanfanon.fandom.com/wiki/Rockman_8_Famicom)
+
+</div>
+
+| Uso no projeto | Fonte | Link |
+|:--|:--|:--|
+| **Músicas (MIDIs)** | Mega Man 2, Homebrew, SMS Power! | [smspower.org](https://www.smspower.org/Homebrew/MegaMan2-SMS) |
+| **Mecânica base** | Mega Man 2, Homebrew, SMS Power! | [smspower.org](https://www.smspower.org/Homebrew/MegaMan2-SMS) |
+| **Base geral do projeto** | Rockman 8 Famicom, Mega Man Fanon Wiki | [fandom.com](https://megamanfanon.fandom.com/wiki/Rockman_8_Famicom) |
+
+Os direitos de cada material pertencem aos seus respectivos autores. Se você é autor de algum dos trabalhos acima e quer ajustar ou remover um crédito, abra uma **Issue**.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
+
+## Como ajudar
+
+Ideias, testes e relatos de bugs são bem-vindos. Abra uma **Issue** neste repositório.
+
+<div align="center">
+
+[![Abrir Issue](https://img.shields.io/badge/ABRIR%20ISSUE-195BA0?style=for-the-badge&logo=github&logoColor=white)](../../issues/new)
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
+
+## FAQ
+
+<details>
+<summary><b>O jogo é gratuito?</b></summary>
+<br>
+Sim. O projeto é 100% gratuito e sem fins lucrativos.
+</details>
+
+<details>
+<summary><b>Posso vender o jogo ou a capa?</b></summary>
+<br>
+Não. É proibido vender o jogo, seus arquivos ou a capa.
+</details>
+
+<details>
+<summary><b>Este repositório distribui ROMs dos jogos originais?</b></summary>
+<br>
+Não. Nenhuma ROM dos jogos originais é distribuída aqui.
+</details>
+
+<details>
+<summary><b>Existe apoio ou aprovação oficial da Capcom, Sega ou Tectoy?</b></summary>
+<br>
+Não. Este é um projeto de fã, sem qualquer vínculo com essas empresas.
+</details>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
+
+## Aviso legal
+
+> **Este é um projeto de fã, não oficial e sem fins lucrativos.**
+
+- Não há vínculo, patrocínio ou aprovação da Capcom, Sega ou Tectoy.
+- *Mega Man*, seus personagens, músicas e artes pertencem à **Capcom**.
+- *Sega*, *Master System* e *Sega Saturn* são marcas da Sega. *Tectoy* é marca da Tectoy.
+- Não há venda, anúncios, doações nem cópias físicas comercializadas.
+- **É proibido vender** o jogo, seus arquivos ou a capa.
+- Este repositório não distribui ROMs dos jogos originais.
+- O conteúdo será removido caso um detentor de direitos solicite.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F07F1A,50:D8141B,100:195BA0&height=4" width="100%" alt="">
+
+<div align="center">
+
+**Feito com nostalgia por Daniel Barbosa BR** 🇧🇷
+
+<sub>Apoie os lançamentos oficiais da Capcom.</sub>
+
+</div>
