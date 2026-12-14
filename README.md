@@ -13,13 +13,14 @@
 ![Status](https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-F07F1A?style=for-the-badge)
 ![Plataforma](https://img.shields.io/badge/PLATAFORMA-MASTER%20SYSTEM-195BA0?style=for-the-badge)
 ![Tipo](https://img.shields.io/badge/TIPO-FANGAME%20N%C3%83O%20OFICIAL-D8141B?style=for-the-badge)
-![Licença](https://img.shields.io/badge/PRE%C3%87O-GRATUITO-2EA44F?style=for-the-badge)
+![Preço](https://img.shields.io/badge/PRE%C3%87O-GRATUITO-2EA44F?style=for-the-badge)
 
 <br>
 
 [Sobre](#sobre) &nbsp;·&nbsp;
 [História](#história) &nbsp;·&nbsp;
 [Recursos](#recursos) &nbsp;·&nbsp;
+[Galeria](#galeria) &nbsp;·&nbsp;
 [Roadmap](#roadmap) &nbsp;·&nbsp;
 [Créditos](#créditos-e-fontes) &nbsp;·&nbsp;
 [Contribuir](#como-contribuir) &nbsp;·&nbsp;
@@ -93,92 +94,34 @@ Conteúdo inspirado na versão de Saturn, incluindo as lutas contra **Cut Man** 
 
 <br>
 
-## Roadmap
+## Galeria
 
-> Os itens abaixo são planos e podem mudar durante o desenvolvimento.
+> Capturas do projeto rodando em emulador. Serão atualizadas conforme o desenvolvimento avança.
 
-| Etapa | Descrição | Status |
-|:--:|:--|:--:|
-| 1 | Recriar fases e chefes dentro dos limites do console | ⬜ Planejado |
-| 2 | Adaptar gráficos e sons para o estilo 8 bits | ⬜ Planejado |
-| 3 | Incluir as lutas extras contra **Cut Man** e **Wood Man** | ⬜ Planejado |
-| 4 | Criar uma galeria de artes | ⬜ Planejado |
-| 5 | Testar em emuladores e no console real | ⬜ Planejado |
-
-<br>
-
-## Créditos e fontes
-
-Este projeto só é possível graças ao trabalho de outras pessoas da comunidade.
-
-| Uso no projeto | Fonte |
-|:--|:--|
-| **Músicas (MIDIs)** | [Mega Man 2 – Homebrew – SMS Power!](https://www.smspower.org/Homebrew/MegaMan2-SMS) |
-| **Mecânica base** | [Mega Man 2 – Homebrew – SMS Power!](https://www.smspower.org/Homebrew/MegaMan2-SMS) |
-| **Base geral do projeto** | [Rockman 8 Famicom – Mega Man Fanon Wiki](https://megamanfanon.fandom.com/wiki/Rockman_8_Famicom) |
-
-Os direitos de cada material pertencem aos seus respectivos autores. Se você é autor de algum dos trabalhos acima e deseja ajustar ou remover um crédito, abra uma **Issue**.
-
-<br>
-
-## Como contribuir
-
-Ideias, testes e relatos de bugs são muito bem-vindos.
-
-1. Acesse a aba **Issues** deste repositório.
-2. Clique em **New issue**.
-3. Descreva sua sugestão ou o problema encontrado, com o máximo de detalhes possível.
-
-<br>
-
-## FAQ
-
-<details>
-<summary><b>O jogo é gratuito?</b></summary>
-<br>
-Sim. O projeto é 100% gratuito e sem fins lucrativos.
-</details>
-
-<details>
-<summary><b>Posso vender o jogo ou a capa?</b></summary>
-<br>
-Não. É proibido vender o jogo, seus arquivos ou a capa.
-</details>
-
-<details>
-<summary><b>Este repositório distribui ROMs dos jogos originais?</b></summary>
-<br>
-Não. Nenhuma ROM dos jogos originais é distribuída aqui.
-</details>
-
-<details>
-<summary><b>Existe apoio ou aprovação oficial da Capcom, Sega ou Tectoy?</b></summary>
-<br>
-Não. Este é um projeto de fã, sem qualquer vínculo com essas empresas.
-</details>
-
-<br>
-
-## Aviso legal
-
-> **Este é um projeto de fã, não oficial e sem fins lucrativos.**
-
-- Não há vínculo, patrocínio ou aprovação da Capcom, Sega ou Tectoy.
-- *Mega Man*, seus personagens, músicas e artes pertencem à **Capcom**.
-- *Sega*, *Master System* e *Sega Saturn* são marcas da Sega. *Tectoy* é marca da Tectoy.
-- Não há venda, anúncios, doações nem cópias físicas comercializadas.
-- **É proibido vender** o jogo, seus arquivos ou a capa.
-- Este repositório não distribui ROMs dos jogos originais.
-- O conteúdo será removido caso um detentor de direitos solicite.
-
-<br>
-
----
-
-<div align="center">
-
-**Feito com nostalgia por Daniel Barbosa BR** 🇧🇷
-
-<sub>Apoie os lançamentos oficiais da Capcom.</sub>
-
-</div>
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/prints/tela-titulo.png" alt="Tela de título" width="100%"><br>
+      <sub>Tela de título</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/prints/selecao-de-chefes.png" alt="Seleção de chefes" width="100%"><br>
+      <sub>Seleção de chefes</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/prints/fase-1.png" alt="Primeira fase" width="100%"><br>
+      <sub>Primeira fase</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/prints/luta-contra-chefe.png" alt="Luta contra chefe" width="100%"><br>
+      <sub>Luta contra chefe</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/prints/cut-man.png" alt="Luta extra: Cut Man" width="100%"><br>
+      <sub>Luta extra: Cut Man</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/prints/wood-man.png" alt="Luta extra: Wood Man" width="100%"><br>
+      <sub>Luta extra: Wood Man</sub>
