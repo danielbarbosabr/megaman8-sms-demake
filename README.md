@@ -1,5 +1,9 @@
 # Mega Man 8: Remake & Demake para Master System
 
+<p align="center">
+  <img src="capa.svg" alt="Capa do fangame Mega Man 8 Remake &amp; Demake para Master System" width="420">
+</p>
+
 **Fangame não oficial e sem fins lucrativos**, criado por Daniel Barbosa BR.
 
 Um port/demake de *Mega Man 8* para o Sega Master System, com a ideia de trazer melhorias e extras inspirados na versão de Sega Saturn.
